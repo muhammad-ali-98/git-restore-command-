@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GitHub + Terminal Quick Guide</title>
+  <style>
+    body{font-family:Segoe UI,Arial,Helvetica,sans-serif;max-width:900px;margin:40px auto;padding:0 20px;color:#111}
+    h1{color:#0366d6}
+    pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow:auto}
+    code{font-family:Consolas,monospace}
+    footer{margin-top:28px;color:#666;font-size:0.9em}
+  </style>
+</head>
+<body>
+  <h1>GitHub + Terminal — Quick Guide</h1>
+  <p>A concise example to create a GitHub repository and manage it from your terminal.</p>
+
+  <h2>Create a repository on GitHub (web) ✅</h2>
+  <ol>
+    <li>Go to <strong>github.com</strong>, sign in, and click <em>New repository</em>.</li>
+    <li>Enter a name (e.g., <code>my-repo</code>), choose Public/Private, and click <em>Create repository</em>.</li>
+  </ol>
+
+  <h2>Initialize locally & push to GitHub 🔧</h2>
+  <p>Run these commands in your project folder (replace <code>&lt;username&gt;</code> and <code>&lt;repo&gt;</code>):</p>
+  <pre><code>git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin https://github.com/&lt;username&gt;/&lt;repo&gt;.git
+git push -u origin main</code></pre>
+
+  <h2>Clone an existing repository 📥</h2>
+  <pre><code>git clone https://github.com/&lt;username&gt;/&lt;repo&gt;.git
+cd &lt;repo&gt;</code></pre>
+
+  <h2>Common workflow (feature branch) 🌿</h2>
+  <pre><code>git checkout -b feature/your-feature
+# make changes
+git add .
+git commit -m "Add feature"
+git push -u origin feature/your-feature
+# then open a Pull Request on GitHub</code></pre>
+
+  <h2>Useful commands</h2>
+  <ul>
+    <li><code>git status</code> — show changes</li>
+    <li><code>git pull</code> — fetch & merge from remote</li>
+    <li><code>git fetch</code> — fetch remote branches</li>
+    <li><code>git merge</code> — merge branches locally</li>
+  </ul>
+
+  <h2>SSH vs HTTPS note 💡</h2>
+  <p>Use HTTPS for simplicity, or set up SSH keys for passwordless pushes. See GitHub docs to add SSH keys to your account.</p>
+
+  <footer>
+    <p>Edit this file to replace <code>&lt;username&gt;</code> and <code>&lt;repo&gt;</code> with your values.</p>
+  </footer>
+</body>
+</html>
